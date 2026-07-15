@@ -2,7 +2,13 @@
 
 Spixo is a professional-grade, full-stack grocery delivery platform built using the MERN stack (MongoDB, Express, React, Node.js). The system is architected as a cohesive three-app ecosystem designed to handle complex hyperlocal logistics—from the initial consumer discovery and purchase to administrative oversight and final-mile fleet fulfillment.
 
-All three frontends are modern, high-performance Progressive Web Apps (PWAs) featuring offline support, custom install triggers, and glassmorphism-inspired UI components.
+All three frontends are modern, high-performance Progressive Web Apps (PWAs) featuring offline support, custom install triggers, and glassmorphism-inspired UI components.<img width="1891" height="907" alt="Screenshot 2026-07-16 005003" src="https://github.com/user-attachments/assets/fd1a9d77-79dd-4e0f-ad0d-8b4c7e59f80b" />
+<img width="1887" height="898" alt="Screenshot 2026-07-16 004926" src="https://github.com/user-attachments/assets/88c0540f-e3c9-49d3-b58a-7b8425bc7fff" />
+<img width="91" height="72" alt="Screenshot 2026-07-16 004917" src="https://github.com/user-attachments/assets/632b183d-02c1-4be7-95a3-e2b5cbd52efc" />
+<img width="1888" height="906" alt="Screenshot 2026-07-16 004832" src="https://github.com/user-attachments/assets/97f12bfb-aefc-489b-98ef-3457b24abb71" />
+<img width="1896" height="898" alt="Screenshot 2026-07-16 004747" src="https://github.com/user-attachments/assets/2236facc-09ca-4154-b05e-f01b4234846d" />
+<img width="1900" height="808" alt="Screenshot 2026-07-16 004734" src="https://github.com/user-attachments/assets/34606afb-d613-47cb-b2f6-915ddb4d395e" />
+
 
 ## Applications Overview
 
